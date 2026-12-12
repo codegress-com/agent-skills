@@ -8,7 +8,7 @@ The catalog is empty. Published skills will be listed here with their purpose, v
 
 ## Install
 
-Use Node.js 22.20 or newer. This repository is private, so authenticate Git for GitHub or run `gh auth login` with an account that can access it.
+Use Node.js 22.20 or newer. You can install skills directly from the public GitHub repository.
 
 List available skills.
 
