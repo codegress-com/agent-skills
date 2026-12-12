@@ -4,7 +4,9 @@ Reusable agent workflows from Codegress, packaged in the [Agent Skills](https://
 
 ## Catalog
 
-The catalog is empty. Published skills will be listed here with their purpose, verified agents, and prerequisites.
+| Skill | What it does | Verified agent | Prerequisites |
+| --- | --- | --- | --- |
+| [draft-release-notes](skills/draft-release-notes/SKILL.md) | Drafts release notes from a list of changes, PR summaries, or a Git range. | Codex (installation) | Change summaries or a local Git repository with the relevant refs |
 
 ## Install
 
@@ -16,13 +18,15 @@ List available skills.
 npx skills add codegress-com/agent-skills --list
 ```
 
-From the project where you want to use a skill, replace `skill-name` with its name from the catalog. This example installs it for Codex.
+From the project where you want to use a skill, install it by its catalog name. This example installs the release notes skill for Codex.
 
 ```sh
-npx skills add codegress-com/agent-skills --skill skill-name --agent codex
+npx skills add codegress-com/agent-skills --skill draft-release-notes --agent codex
 ```
 
 Use `--agent claude-code` or `--agent cursor` to target those agents, or omit `--agent` to use the installer's selection. Add `--global` to install for your user across projects. To reproduce an installation, use `codegress-com/agent-skills@<tag-or-commit>` as the source.
+
+See the [getting started guide](docs/getting-started.md) for an example prompt, expected output, and commands to update or remove the skill.
 
 See the [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) for source formats and options.
 
