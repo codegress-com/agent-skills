@@ -37,4 +37,4 @@ skills/
     └── scripts/      # optional executable helpers
 ```
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT License](LICENSE)
+[Questions, issues, and suggestions](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT License](LICENSE)
