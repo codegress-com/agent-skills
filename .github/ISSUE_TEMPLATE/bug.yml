@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a problem with a skill or its installation
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Skill and installed version
+      description: Include the skill name and the tag or commit if known.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the agent, OS, and Node.js version if installation failed.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and expected behavior
+      description: Describe what happened and include a minimal example with synthetic data.
+    validations:
+      required: true
